@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Compass Housing Society | Find Your Happy Place</title>
+    <meta name="description" content="Learn about Compass Housing Society - Our mission, values, story, and commitment to helping you find your perfect property. Discover why we're the trusted partner in real estate.">
+    <meta name="keywords" content="about us, compass housing, real estate, company history, mission, values, leadership team">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        :root{--primary:#FF5200;--secondary:#FFF0E9;--light:#ffffff;--dark:#000000;--nav-footer-bg:#000000;--bg-color:#ffffff;--text-color:#000000;--text-muted:#666666;--card-bg:#ffffff;--shadow:0 4px 20px rgba(0,0,0,0.08);--light-bg:#f9f9f9;}
+        [data-theme="dark"]{--primary:#FF5200;--secondary:#FFF0E9;--light:#f5f5f5;--dark:#000000;--nav-footer-bg:#000000;--bg-color:#000000;--text-color:#f5f5f5;--text-muted:#AAAAAA;--card-bg:#111111;--shadow:0 4px 20px rgba(255,255,255,0.1);--light-bg:#1A1A1A;}
+        *{margin:0;padding:0;box-sizing:border-box;transition:background-color 0.3s,color 0.3s,border-color 0.3s,box-shadow 0.3s;}
+        body{font-family:'Clash Display',sans-serif;background-color:var(--bg-color);color:var(--text-color);line-height:1.6;position:relative;min-height:100vh;font-size:16px;overflow-x:hidden;}
+        body::before{content:"";position:fixed;top:0;left:0;width:100%;height:100%;background-image:url("Images/transparent-logo.jpeg");background-repeat:no-repeat;background-position:center;background-size:570px auto;opacity:0.06;pointer-events:none;z-index:-1;}
+        [data-theme="dark"] body::before{display:none;}
+        h1,h2,h3,h4,h5,h6,.logo-text,.section-title,.hero-title,.property-title,.service-card h4,.testimonial-card h5,.footer-column h3,.copyright,.btn,.login-btn,.theme-toggle,nav ul li a,.mobile-nav ul li a,.mobile-dropdown-toggle,.logo-tagline,.hero-subtitle,.section-subtitle,.property-price,.feature div,.text-muted,p,span,li,a,.footer-column p,.footer-column ul li a,.copyright,.property-address,.feature-label,.developer-tagline,.detail-label,.logo-tagline{font-family:'Clash Display',sans-serif;}
+        h1{font-size:44px;}
+        h2{font-size:34px;}
+        h3{font-size:24px;}
+        h4,h5,h6{font-size:17px;}
+        p,span,li,a,.footer-column p,.footer-column ul li a,.copyright,.property-address,.feature-label,.developer-tagline,.detail-label,.logo-tagline{font-size:16px;}
+        .text-muted{color:var(--text-muted)!important;}
+        header{background-color:var(--nav-footer-bg);padding:10px 0;box-shadow:0 2px 15px rgba(0,0,0,0.08);position:sticky;top:0;z-index:1000;}
+        .logo-container{display:flex;align-items:center;gap:10px;}
+        .logo-icon{width:50px;height:50px;background:var(--light);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--primary);font-weight:bold;font-size:18px;overflow:hidden;}
+        .logo-icon img{width:100%;height:100%;object-fit:cover;border-radius:50%;}
+        .logo-text{font-size:24px;font-weight:700;color:var(--light);}
+        .logo-tagline{font-size:16px;color:rgba(255,255,255,0.8);margin-top:-5px;}
+        nav ul{display:flex;list-style:none;margin:0;padding-left:100px;align-items:center;}
+        nav ul li{margin:0 15px;position:relative;}
+        nav ul li a{text-decoration:none;color:var(--light);font-size:16px;transition:color 0.3s;position:relative;padding:5px 0;}
+        nav ul li a:hover{color:rgba(255,255,255,0.8);}
+        .dropdown-menu{display:none;position:absolute;top:100%;left:0;background:var(--light);min-width:180px;box-shadow:0 5px 15px rgba(0,0,0,0.1);border-radius:5px;z-index:1000;}
+        .dropdown-menu li{margin:0;}
+        .dropdown-menu li a{color:var(--dark);padding:10px 15px;display:block;border-bottom:1px solid rgba(0,0,0,0.05);}
+        .dropdown-menu li a:hover{background:rgba(0,0,0,0.05);color:var(--primary);}
+        .dropdown:hover .dropdown-menu{display:block;}
+        .login-btn{background:var(--primary);color:var(--light);padding:8px 20px;border-radius:5px;text-decoration:none;font-weight:600;transition:0.3s;border:none;font-size:16px;}
+        .login-btn:hover{background:rgba(255,255,255,0.9);color:var(--primary);}
+        .theme-toggle{background:transparent;color:var(--light);border:1px solid var(--light);padding:8px 12px;border-radius:5px;cursor:pointer;transition:0.3s;font-size:16px;margin-right:10px;}
+        .theme-toggle:hover{background:rgba(255,255,255,0.1);}
+        .nav-login-container{display:flex;align-items:center;margin-left:auto;}
+        .mobile-nav-toggle{display:none;background:none;border:none;color:var(--light);font-size:1.5rem;cursor:pointer;}
+        .mobile-nav{position:fixed;top:0;right:-100%;width:280px;height:100vh;background:var(--nav-footer-bg);padding:80px 20px 20px;transition:right 0.3s ease;z-index:99;box-shadow:-5px 0 15px rgba(0,0,0,0.1);}
+        .mobile-nav.active{right:0;}
+        .mobile-nav ul{list-style:none;padding:0;margin:0;}
+        .mobile-nav ul li{margin-bottom:15px;}
+        .mobile-nav ul li a{color:var(--light);text-decoration:none;font-size:16px;display:block;padding:10px 0;border-bottom:1px solid rgba(255,255,255,0.3);}
+        .mobile-nav-close{position:absolute;top:20px;right:20px;background:none;border:none;color:var(--light);font-size:1.5rem;cursor:pointer;}
+        .overlay{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.5);z-index:98;display:none;}
+        .overlay.active{display:block;}
+        .mobile-dropdown{position:relative;}
+        .mobile-dropdown-toggle{display:flex;justify-content:space-between;align-items:center;width:100%;}
+        .mobile-dropdown-menu{display:none;background:rgba(255,255,255,0.1);margin-top:10px;border-radius:5px;overflow:hidden;}
+        .mobile-dropdown-menu.active{display:block;}
+        .mobile-dropdown-menu li{margin-bottom:0;}
+        .mobile-dropdown-menu li a{padding-left:20px;border-bottom:1px solid rgba(255,255,255,0.2);}
+        
+        .about-hero{min-height:70vh;display:flex;align-items:center;background:url('https://images.unsplash.com/photo-1560520031-3a4dc4e9de0c') center/cover no-repeat;position:relative;color:white;margin-top:80px;text-align:center;opacity: 0.8;}
+        [data-theme="dark"] .about-hero{background:url('https://images.unsplash.com/photo-1560520031-3a4dc4e9de0c') center/cover no-repeat;}
+        .hero-title{font-size:3.5rem;font-weight:800;margin-bottom:1.5rem;text-shadow:0 3px 15px rgba(0,0,0,0.7);}
+        .hero-text{font-size:1.4rem;font-weight:400;color:rgba(255,255,255,0.95);margin-bottom:2.5rem;line-height:1.6;max-width:800px;margin-left:auto;margin-right:auto;}
+        .btn-primary-orange{background:var(--primary);color:white;padding:0.9rem 2.5rem;border:none;border-radius:8px;font-weight:600;font-size:1rem;transition:all 0.3s ease;text-decoration:none;display:inline-block;}
+        .btn-primary-orange:hover{background:rgb(220,70,0);color:white;transform:translateY(-2px);box-shadow:0 10px 25px rgba(255,82,0,0.3);}
+        .btn-primary-orange.btn-lg{padding:1.1rem 3rem;font-size:1.2rem;border-radius:50px;font-weight:700;transition:all 0.4s ease;box-shadow:0 8px 25px rgba(255,82,0,0.3);}
+        .btn-primary-orange.btn-lg:hover{background:rgb(220,70,0);transform:translateY(-5px) scale(1.05);box-shadow:0 15px 35px rgba(255,82,0,0.4);}
+        [data-theme="dark"] .btn-primary-orange.btn-lg:hover{background:rgb(220,70,0);}
+        
+        .section-padding{padding:3.5rem 0;}
+        .section-title{font-size:2.5rem;font-weight:800;margin-bottom:1rem;text-align:center;position:relative;color:var(--text-color);}
+        .section-subtitle{text-align:center;color:var(--text-muted);margin-bottom:2.5rem;max-width:700px;margin-left:auto;margin-right:auto;}
+        
+        .story-content{display:flex;align-items:center;gap:4rem;flex-wrap:wrap;}
+        .story-text{flex:1;min-width:500px;}
+        .story-text h2{font-size:2.8rem;font-weight:800;margin-bottom:2rem;color:var(--text-color);}
+        .story-text p{font-size:1.1rem;line-height:1.8;margin-bottom:1.5rem;color:var(--text-muted);}
+        .quote-box{background:var(--card-bg);border-radius:12px;padding:2rem;margin-top:2rem;border-left:5px solid var(--primary);box-shadow:var(--shadow);}
+        .quote-text{font-size:1.3rem;font-weight:600;line-height:1.6;color:var(--text-color);margin-bottom:1rem;}
+        .quote-author{font-size:1rem;font-weight:700;color:var(--primary);}
+        .quote-title{font-size:0.9rem;color:var(--text-muted);font-weight:500;}
+        .story-image{flex:1;border-radius:12px;overflow:hidden;box-shadow:var(--shadow);min-width:400px;}
+        .story-image img{width:100%;height:auto;object-fit:cover;}
+        
+        .card-hover{background:var(--card-bg);border-radius:16px;padding:2.5rem 2rem;box-shadow:var(--shadow);transition:all 0.4s cubic-bezier(0.4,0,0.2,1);border:1px solid rgba(255,82,0,0.1);height:100%;text-align:center;}
+        [data-theme="dark"] .card-hover{background:#000000;border:1px solid rgba(255,82,0,0.2);}
+        .card-hover:hover{transform:translateY(-10px);box-shadow:0 20px 40px rgba(255,82,0,0.15);}
+        [data-theme="dark"] .card-hover:hover{box-shadow:0 20px 40px rgba(255,82,0,0.25);}
+        .icon-circle{width:80px;height:80px;background:var(--primary);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 1.5rem;color:white;font-size:2rem;}
+        
+        .timeline{position:relative;max-width:900px;margin:0 auto;}
+        .timeline::before{content:'';position:absolute;left:50%;transform:translateX(-50%);width:4px;height:100%;background:var(--primary);}
+        .timeline-item{display:flex;margin-bottom:3rem;position:relative;}
+        .timeline-item:nth-child(odd){flex-direction:row-reverse;}
+        .timeline-content{background:var(--card-bg);border-radius:12px;padding:1.8rem;box-shadow:var(--shadow);width:45%;border:1px solid rgba(255,82,0,0.1);}
+        [data-theme="dark"] .timeline-content{background:#000000;border:1px solid rgba(255,82,0,0.3);}
+        .timeline-dot{position:absolute;left:50%;transform:translateX(-50%);width:20px;height:20px;background:var(--primary);border-radius:50%;top:20px;}
+        
+        .value-box{background:var(--card-bg);border-radius:12px;padding:2rem;box-shadow:var(--shadow);transition:all 0.3s ease;border:1px solid rgba(255,82,0,0.1);text-align:center;height:100%;}
+        [data-theme="dark"] .value-box{background:#000000;border:1px solid rgba(255,82,0,0.3);}
+        .value-box:hover{transform:translateY(-5px);}
+        
+        .team-card{background:var(--card-bg);border-radius:16px;padding:2rem;box-shadow:var(--shadow);transition:all 0.4s ease;border:1px solid rgba(255,82,0,0.1);text-align:center;height:100%;}
+        [data-theme="dark"] .team-card{background:#000000;border:1px solid rgba(255,82,0,0.3);}
+        .team-card:hover{transform:translateY(-10px);}
+        .team-img{width:150px;height:150px;border-radius:50%;object-fit:cover;margin:0 auto 1.5rem;border:5px solid var(--primary);}
+      
+        
+        .stats-section{background:url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c');background-size:cover;color:white;padding:3.5rem 0;position:relative;overflow:hidden;}
+        [data-theme="dark"] .stats-section{background:linear-gradient(rgba(0,0,0,0.85),rgba(0,0,0,0.9)),url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c');}
+        .stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:3rem;}
+        .stat-item{text-align:center;}
+        .stat-item h3{font-size:4rem;font-weight:800;color:white;margin-bottom:0.5rem;text-shadow:0 2px 10px rgba(0,0,0,0.2);}
+        .stat-item p{color:white;font-size:1.2rem;font-weight:500;}
+        
+        footer{background-color:var(--nav-footer-bg);color:var(--light);padding:50px 0 20px;}
+        .footer-content{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:40px;margin-bottom:40px;}
+        .footer-column h3{margin-bottom:20px;font-size:17px;color:var(--light);font-weight:600;}
+        .footer-column p{color:rgba(255,255,255,0.8);font-weight:400;font-size:16px;margin-bottom:15px;}
+        .footer-column ul{list-style:none;padding:0;margin:0;}
+        .footer-column ul li{margin-bottom:10px;}
+        .footer-column ul li a{color:rgba(255,255,255,0.8);text-decoration:none;transition:color 0.3s;font-weight:400;font-size:16px;display:inline-block;}
+        .footer-column ul li a:hover{color:var(--light);transform:translateX(5px);}
+        .contact-info p{display:flex;align-items:center;gap:10px;margin-bottom:10px;}
+        .contact-info i{color:var(--primary);width:20px;}
+        .copyright{text-align:center;padding-top:20px;border-top:1px solid rgba(255,255,255,0.3);font-size:16px;margin-top:30px;color:rgba(255,255,255,0.8);font-weight:400;}
+        
+        .scroll-top{position:fixed;bottom:2rem;right:2rem;width:50px;height:50px;background:var(--primary);color:white;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;opacity:0;visibility:hidden;transition:all 0.3s ease;z-index:1000;box-shadow:0 4px 15px rgba(255,82,0,0.3);border:none;}
+        .scroll-top.show{opacity:1;visibility:visible;}
+        .scroll-top:hover{transform:translateY(-5px)scale(1.1);background:rgb(220,70,0);}
+        
+        [data-theme="dark"] .dropdown-menu{background:#111111;}
+        [data-theme="dark"] .dropdown-menu li a{color:#f5f5f5;}
+        [data-theme="dark"] .dropdown-menu li a:hover{background:rgba(255,255,255,0.1);color:var(--primary);}
+        [data-theme="dark"] .mobile-dropdown-menu{background:rgba(255,255,255,0.2);}
+        [data-theme="dark"] .mobile-dropdown-menu li a{color:#f5f5f5;}
+        
+        .mobile-nav ul {
+            text-align: center;
+        }
+        
+        .mobile-nav ul li {
+            display: flex;
+            justify-content: center;
+        }
+        
+        .mobile-nav ul li a,
+        .mobile-nav ul li .login-btn,
+        .mobile-nav ul li .theme-toggle {
+            justify-content: center;
+            text-align: center;
+            width: 100%;
+            max-width: 200px;
+            margin: 0 auto;
+        }
+        
+        .mobile-nav ul li .theme-toggle {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .mobile-nav ul li .login-btn {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .mobile-dropdown-toggle {
+            justify-content: center;
+        }
+        
+        .mobile-dropdown-menu li a {
+            text-align: center;
+            padding-left: 0;
+        }
+        
+        @media (max-width:1200px){
+            .hero-title{font-size:3rem;}
+            .hero-text{font-size:1.3rem;}
+            .section-padding { padding: 3rem 0; }
+            .stats-section { padding: 3rem 0; }
+        }
+        
+        @media (max-width:992px){
+            nav ul{display:none;}
+            .mobile-nav-toggle{display:block;}
+            .logo-text{font-size:20px;}
+            .logo-icon{width:40px;height:40px;}
+            .hero-title{font-size:2.5rem;}
+            .story-text{text-align:center;min-width:100%;}
+            .quote-box{text-align:center;}
+            .story-image{min-width:100%;}
+            .timeline::before{left:30px;}
+            .timeline-item{flex-direction:row!important;}
+            .timeline-content{width:calc(100% - 80px);margin-left:80px;}
+            .timeline-dot{left:30px;}
+            .section-padding { padding: 2.5rem 0; }
+            .stats-section { padding: 2.5rem 0; }
+        }
+        
+        @media (max-width:768px){
+            .hero-title{font-size:2rem;}
+            .hero-text{font-size:1.1rem;}
+            .about-hero{min-height:80vh;margin-top:70px;}
+            .section-subtitle{font-size:0.95rem;padding:0 1rem;}
+            .story-content{flex-direction:column;}
+            .section-padding { padding: 2rem 0; }
+            .stats-section { padding: 2rem 0; }
+        }
+        
+        @media (max-width:576px){
+            .hero-title{font-size:1.8rem;}
+            .hero-text{font-size:1rem;}
+            .logo-text{font-size:18px;}
+            .logo-icon{width:35px;height:35px;}
+            .footer-content{grid-template-columns:1fr;gap:30px;text-align:center;}
+            .contact-info p{justify-content:center;}
+            .section-subtitle{font-size:0.9rem;padding:0 0.5rem;margin-bottom:2rem;}
+            .stats-grid{gap:2rem;}
+            .stat-item h3{font-size:3rem;}
+            .stat-item p{font-size:1rem;}
+            .section-padding { padding: 1.8rem 0; }
+            .stats-section { padding: 1.8rem 0; }
+        }
+        
+        @media (max-width:480px){
+            .hero-title{font-size:1.6rem;}
+            .hero-text{font-size:0.9rem;}
+            .section-subtitle{font-size:0.85rem;margin-bottom:1.5rem;}
+            .stats-grid{grid-template-columns:1fr;gap:1.5rem;}
+            .section-padding { padding: 1.5rem 0; }
+            .stats-section { padding: 1.5rem 0; }
+        }
+        
+        @media (max-width:400px){
+            .section-padding { padding: 1.2rem 0; }
+            .stats-section { padding: 1.2rem 0; }
+        }
+    </style>
+</head>
+<body data-theme="light">
+    <header>
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center">
+                <div class="logo-container">
+                    <div class="logo-icon">
+                        <img src="Images/logo.jpeg" alt="Compass Housing Logo">
+                    </div>
+                    <div>
+                        <div class="logo-text">Compass Housing</div>
+                    </div>
+                </div>
+                
+                <nav class="d-none d-md-block">
+                    <ul>
+                        <li><a href="index.html">Home 1</a></li>
+                        <li><a href="index2.html">Home 2</a></li>
+                        <li><a href="aboutus.html" class="active">About Us</a></li>
+                        <li class="dropdown">
+                            <a href="service.html">Services <i class="fas fa-chevron-down"></i></a>
+                            <ul class="dropdown-menu">
+                                <li><a href="servicedetails.html">Service Details</a></li>
+                            </ul>
+                        </li>
+                        <li class="dropdown">
+                            <a href="blog.html">Blog <i class="fas fa-chevron-down"></i></a>
+                            <ul class="dropdown-menu">
+                                <li><a href="blogdetails.html">Blog Details</a></li>
+                            </ul>
+                        </li>
+                        <li class="dropdown">
+                            <a href="contact.html">Contact Us <i class="fas fa-chevron-down"></i></a>
+                            <ul class="dropdown-menu">
+                                <li><a href="additionalpages.html">Additional Page</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </nav>
+                
+                <div class="nav-login-container d-none d-md-block">
+                    <button class="theme-toggle" id="themeToggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <a href="login.html" class="login-btn">Login</a>
+                </div>
+                
+                <button class="mobile-nav-toggle d-md-none">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        
+        <div class="mobile-nav">
+            <button class="mobile-nav-close">
+                <i class="fas fa-times"></i>
+            </button>
+            <ul>
+                <li><a href="index.html">Home 1</a></li>
+                <li><a href="index2.html">Home 2</a></li>
+                <li><a href="aboutus.html" class="active">About Us</a></li>
+                <li class="mobile-dropdown">
+                    <a href="service.html" class="mobile-dropdown-toggle">Services <i class="fas fa-chevron-down"></i></a>
+                    <ul class="mobile-dropdown-menu">
+                        <li><a href="servicedetails.html">Service Details</a></li>
+                    </ul>
+                </li>
+                <li class="mobile-dropdown">
+                    <a href="blog.html" class="mobile-dropdown-toggle">Blog <i class="fas fa-chevron-down"></i></a>
+                    <ul class="mobile-dropdown-menu">
+                        <li><a href="blogdetails.html">Blog Details</a></li>
+                    </ul>
+                </li>
+                <li class="mobile-dropdown">
+                    <a href="contact.html" class="mobile-dropdown-toggle">Contact Us <i class="fas fa-chevron-down"></i></a>
+                    <ul class="mobile-dropdown-menu">
+                        <li><a href="additionalpages.html">Additional Page</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <button class="theme-toggle" id="mobileThemeToggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </li>
+                <li>
+                    <a href="login.html" class="login-btn">Login</a>
+                </li>
+            </ul>
+        </div>
+        <div class="overlay"></div>
+    </header>
+<section class="section-padding" id="our-story">
+        <div class="container">
+            <div class="story-content">
+                <div class="story-text">
+                    <h2>Our Story</h2>
+                    <p>Compass Housing Society was founded in 2005 with a simple yet powerful vision: to help people find their perfect home. What started as a small family-run real estate agency has grown into one of the most trusted names in the property industry.</p>
+                    <p>Our founders believed that finding a home should be more than just a transaction - it should be a journey towards happiness, security, and fulfillment. This philosophy continues to guide everything we do today.</p>
+
+                </div>
+                <div class="story-image">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="Compass Housing Team">
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="about-hero">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h1 class="hero-title">About Compass Housing Society</h1>
+                    <p class="hero-text">Your trusted partner in finding the perfect property since 2005. We're committed to helping you find your happy place with integrity, expertise, and personalized service.</p>
+                    <a href="#our-story" class="btn-primary-orange btn-lg">Discover Our Story</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section-padding">
+        <div class="container">
+            <div class="row g-4 justify-content-center">
+                <div class="col-lg-5">
+                    <div class="card-hover">
+                        <div class="card-content">
+                            <div class="icon-circle">
+                                <i class="fas fa-bullseye"></i>
+                            </div>
+                            <h3>Our Mission</h3>
+                            <p class="text-muted">To guide individuals and families in finding their perfect home by providing exceptional service, expert advice, and access to premium properties that meet their unique needs and aspirations.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5">
+                    <div class="card-hover">
+                        <div class="card-content">
+                            <div class="icon-circle">
+                                <i class="fas fa-eye"></i>
+                            </div>
+                            <h3>Our Vision</h3>
+                            <p class="text-muted">To become the most trusted and respected housing partner nationwide, recognized for our integrity, expertise, and commitment to helping every client find their happy place.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Journey</h2>
+                <p class="section-subtitle">Milestones in our story of helping people find their happy places</p>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h4>2005</h4>
+                        <h5>Foundation</h5>
+                        <p>Compass Housing Society was founded with a vision to revolutionize the home-finding experience.</p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h4>2010</h4>
+                        <h5>First Award</h5>
+                        <p>Received the "Best Real Estate Agency" award for our innovative approach and customer service excellence.</p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h4>2015</h4>
+                        <h5>National Expansion</h5>
+                        <p>Expanded our services to multiple cities, helping more families find their dream homes across the country.</p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h4>2020</h4>
+                        <h5>Digital Transformation</h5>
+                        <p>Launched our comprehensive digital platform, making property search easier and more accessible for everyone.</p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h4>2023</h4>
+                        <h5>10,000+ Happy Clients</h5>
+                        <p>Celebrated helping over 10,000 families find their perfect homes and happy places.</p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Values</h2>
+                <p class="section-subtitle">The principles that guide everything we do</p>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-5">
+                    <div class="value-box">
+                        <div class="icon-circle" style="width: 60px; height: 60px; font-size: 1.5rem;">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h4>Client-Centric</h4>
+                        <p class="text-muted">Your happiness is our priority. We listen carefully to understand your needs and work tirelessly to exceed your expectations.</p>
+                    </div>
+                </div>
+                <div class="col-md-5">
+                    <div class="value-box">
+                        <div class="icon-circle" style="width: 60px; height: 60px; font-size: 1.5rem;">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h4>Integrity</h4>
+                        <p class="text-muted">We believe in transparency, honesty, and ethical practices in all our dealings. Your trust is our most valuable asset.</p>
+                    </div>
+                </div>
+                <div class="col-md-5">
+                    <div class="value-box">
+                        <div class="icon-circle" style="width: 60px; height: 60px; font-size: 1.5rem;">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h4>Expertise</h4>
+                        <p class="text-muted">With years of industry experience, we provide knowledgeable guidance to help you make informed decisions.</p>
+                    </div>
+                </div>
+                <div class="col-md-5">
+                    <div class="value-box">
+                        <div class="icon-circle" style="width: 60px; height: 60px; font-size: 1.5rem;">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h4>Community</h4>
+                        <p class="text-muted">We're more than just a business - we're part of the communities we serve, helping build neighborhoods where people thrive.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Leadership Team</h2>
+                <p class="section-subtitle">The dedicated professionals guiding our mission</p>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-4">
+                    <div class="team-card">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d" class="team-img" alt="CEO">
+                        <h4>Michael Johnson</h4>
+                        <p class="text-muted">Founder & CEO</p>
+                        <p>Visionary leader with 20+ years in real estate, passionate about helping people find their perfect homes.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="team-card">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80" class="team-img" alt="COO">
+                        <h4>Sarah Williams</h4>
+                        <p class="text-muted">Chief Operations Officer</p>
+                        <p>Expert in property management and client relations, ensuring seamless experiences for all our clients.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="team-card">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e" class="team-img" alt="CTO">
+                        <h4>David Chen</h4>
+                        <p class="text-muted">Chief Technology Officer</p>
+                        <p>Technology innovator dedicated to creating digital solutions that simplify the home-finding process.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Compass Housing Society</h3>
+                    <p>Your trusted partner in finding the perfect property. Find your happy place with us through our expert guidance and premium property selections.</p>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home1</a></li>
+                        <li><a href="index2.html">Home2</a></li>
+                        <li><a href="aboutus.html">About Us</a></li>
+                        <li><a href="service.html">Services</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Our Services</h3>
+                    <ul>
+                        <li><a href="service.html">Property Search</a></li>
+                        <li><a href="service.html">Investment Consulting</a></li>
+                        <li><a href="service.html">Home Valuation</a></li>
+                        <li><a href="service.html">Property Management</a></li>
+                        <li><a href="service.html">Legal Assistance</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Contact Information</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Estate Avenue, City Center, 10001</p>
+                        <p><i class="fas fa-phone"></i> +1 (234) 567-8900</p>
+                        <p><i class="fas fa-envelope"></i> info@compasshousing.com</p>
+                        <p><i class="fas fa-clock"></i> Mon-Fri: 9AM-6PM, Sat: 10AM-4PM</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="copyright">
+                © 2023 Compass Housing Society. All rights reserved. | Find Your Happy Place
+            </div>
+        </div>
+    </footer>
+
+    <div class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        const mobileNavToggle = document.querySelector('.mobile-nav-toggle');
+        const mobileNav = document.querySelector('.mobile-nav');
+        const mobileNavClose = document.querySelector('.mobile-nav-close');
+        const overlay = document.querySelector('.overlay');
+        
+        mobileNavToggle.addEventListener('click', () => {
+            mobileNav.classList.add('active');
+            overlay.classList.add('active');
+        });
+        
+        mobileNavClose.addEventListener('click', () => {
+            mobileNav.classList.remove('active');
+            overlay.classList.remove('active');
+        });
+        
+        overlay.addEventListener('click', () => {
+            mobileNav.classList.remove('active');
+            overlay.classList.remove('active');
+        });
+        
+        const mobileDropdownToggles = document.querySelectorAll('.mobile-dropdown-toggle');
+        
+        mobileDropdownToggles.forEach(toggle => {
+            toggle.addEventListener('click', (e) => {
+                e.preventDefault();
+                const dropdownMenu = toggle.nextElementSibling;
+                dropdownMenu.classList.toggle('active');
+                
+                const chevron = toggle.querySelector('i');
+                chevron.classList.toggle('fa-chevron-down');
+                chevron.classList.toggle('fa-chevron-up');
+            });
+        });
+        
+        const themeToggle = document.getElementById('themeToggle');
+        const mobileThemeToggle = document.getElementById('mobileThemeToggle');
+        const themeIcon = themeToggle ? themeToggle.querySelector('i') : null;
+        const mobileThemeIcon = mobileThemeToggle ? mobileThemeToggle.querySelector('i') : null;
+        
+        function toggleTheme() {
+            const currentTheme = document.body.getAttribute('data-theme');
+            const newTheme = currentTheme === 'light' ? 'dark' : 'light';
+            
+            document.body.setAttribute('data-theme', newTheme);
+            if (themeIcon) {
+                themeIcon.className = newTheme === 'light' ? 'fas fa-moon' : 'fas fa-sun';
+            }
+            if (mobileThemeIcon) {
+                mobileThemeIcon.className = newTheme === 'light' ? 'fas fa-moon' : 'fas fa-sun';
+            }
+            
+            localStorage.setItem('theme', newTheme);
+        }
+        
+        if (themeToggle) {
+            themeToggle.addEventListener('click', toggleTheme);
+        }
+        
+        if (mobileThemeToggle) {
+            mobileThemeToggle.addEventListener('click', toggleTheme);
+        }
+        
+        const savedTheme = localStorage.getItem('theme');
+        if (savedTheme) {
+            document.body.setAttribute('data-theme', savedTheme);
+            if (themeIcon) {
+                themeIcon.className = savedTheme === 'light' ? 'fas fa-moon' : 'fas fa-sun';
+            }
+            if (mobileThemeIcon) {
+                mobileThemeIcon.className = savedTheme === 'light' ? 'fas fa-moon' : 'fas fa-sun';
+            }
+        }
+        
+        const scrollTop = document.getElementById('scrollTop');
+        window.addEventListener('scroll', () => {
+            scrollTop.classList.toggle('show', window.scrollY > 300);
+        });
+        
+        scrollTop.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+        
+        const counters = document.querySelectorAll('.counter');
+        const startCounter = (counter) => {
+            const target = parseInt(counter.getAttribute('data-target'));
+            const increment = target / 100;
+            let current = 0;
+            
+            const updateCounter = () => {
+                current += increment;
+                counter.textContent = Math.floor(current) + (counter.textContent.includes('%') ? '%' : '+');
+                
+                if (current < target) {
+                    setTimeout(updateCounter, 20);
+                } else {
+                    counter.textContent = target + (counter.textContent.includes('%') ? '%' : '+');
+                }
+            };
+            updateCounter();
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    startCounter(entry.target);
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+        
+        counters.forEach(counter => observer.observe(counter));
+        
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href === '#') return;
+                
+                e.preventDefault();
+                const target = document.querySelector(href);
+                if (target) {
+                    window.scrollTo({
+                        top: target.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    if (mobileNav.classList.contains('active')) {
+                        mobileNav.classList.remove('active');
+                        overlay.classList.remove('active');
+                    }
+                }
+            });
+        });
+        
+        document.addEventListener('DOMContentLoaded', function() {
+            const currentPage = window.location.pathname.split('/').pop();
+            const navLinks = document.querySelectorAll('nav ul li a, .mobile-nav ul li a');
+            
+            navLinks.forEach(link => {
+                const linkHref = link.getAttribute('href');
+                if (linkHref === currentPage || 
+                    (currentPage === '' && linkHref === 'aboutus.html')) {
+                    link.classList.add('active');
+                }
+            });
+        });
+        
+        document.querySelectorAll('.card-hover, .team-card, .value-box').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-10px)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0)';
+            });
+        });
+    </script>
+</body>
+</html>

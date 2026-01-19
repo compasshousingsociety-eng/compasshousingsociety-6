@@ -1,0 +1,1175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - Compass Housing Society | Premium Real Estate Solutions</title>
+    <meta name="description" content="Discover comprehensive real estate services from Compass Housing Society. Property search, investment consulting, home valuation, and property management.">
+    <meta name="keywords" content="real estate services, property search, investment consulting, home valuation, property management, real estate solutions">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        :root { --primary: #FF5200; --secondary: #FFF0E9; --light: #ffffff; --dark: #000000; --nav-footer-bg: #000000; --bg-color: #ffffff; --text-color: #000000; --text-muted: #666666; --card-bg: #ffffff; --shadow: 0 4px 20px rgba(0,0,0,0.08); --light-bg: #f9f9f9; }
+        [data-theme="dark"] { --primary: #FF5200; --secondary: #FFF0E9; --light: #f5f5f5; --dark: #000000; --nav-footer-bg: #000000; --bg-color: #000000; --text-color: #f5f5f5; --text-muted: #AAAAAA; --card-bg: #111111; --shadow: 0 4px 20px rgba(255,255,255,0.1); --light-bg: #1A1A1A; }
+        * { margin: 0; padding: 0; box-sizing: border-box; transition: background-color 0.3s, color 0.3s, border-color 0.3s, box-shadow 0.3s; }
+        body { font-family: 'Clash Display', sans-serif; background-color: var(--bg-color); color: var(--text-color); line-height: 1.6; position: relative; min-height: 100vh; font-size: 16px; overflow-x: hidden; }
+        body::before { content: ""; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background-image: url("Images/transparent-logo.jpeg"); background-repeat: no-repeat; background-position: center; background-size: 570px auto; opacity: 0.06; pointer-events: none; z-index: -1; }
+        [data-theme="dark"] body::before { opacity: 0.03; }
+        h1, h2, h3, h4, h5, h6, .logo-text, .section-title, .hero-title, .property-title, .service-card h4, .testimonial-card h5, .footer-column h3, .copyright, .btn, .login-btn, .theme-toggle, nav ul li a, .mobile-nav ul li a, .mobile-dropdown-toggle, .logo-tagline, .hero-subtitle, .section-subtitle, .property-price, .feature div, .text-muted, p, span, li, a, .footer-column p, .footer-column ul li a, .property-address, .feature-label, .developer-tagline, .detail-label, input, select, option, textarea, .contact-info p, .client-img + div h5, .client-img + div small { font-family: 'Clash Display', sans-serif; }
+        h1 { font-size: 44px; } h2 { font-size: 34px; } h3 { font-size: 24px; } h4, h5, h6 { font-size: 17px; }
+        p, span, li, a, .footer-column p, .footer-column ul li a, .copyright, .property-address, .feature-label, .developer-tagline, .detail-label, .logo-tagline { font-size: 16px; }
+        .text-muted { color: var(--text-muted) !important; }
+        header { background-color: var(--nav-footer-bg); padding: 10px 0; box-shadow: 0 2px 15px rgba(0,0,0,0.08); position: sticky; top: 0; z-index: 1000; }
+        .logo-container { display: flex; align-items: center; gap: 10px; }
+        .logo-icon { width: 50px; height: 50px; background: var(--light); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--primary); font-weight: bold; font-size: 18px; overflow: hidden; }
+        .logo-icon img { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; }
+        .logo-text { font-size: 24px; font-weight: 700; color: var(--light); }
+        .logo-tagline { font-size: 16px; color: rgba(255,255,255,0.8); margin-top: -5px; }
+        nav ul { display: flex; list-style: none; margin: 0; padding-left: 100px; align-items: center; }
+        nav ul li { margin: 0 15px; position: relative; }
+        nav ul li a { text-decoration: none; color: var(--light); font-size: 16px; transition: color 0.3s; position: relative; padding: 5px 0; }
+        nav ul li a:hover { color: rgba(255,255,255,0.8); }
+        .dropdown-menu { display: none; position: absolute; top: 100%; left: 0; background: var(--light); min-width: 180px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); border-radius: 5px; z-index: 1000; }
+        .dropdown-menu li { margin: 0; }
+        .dropdown-menu li a { color: var(--dark); padding: 10px 15px; display: block; border-bottom: 1px solid rgba(0,0,0,0.05); }
+        .dropdown-menu li a:hover { background: rgba(0,0,0,0.05); color: var(--primary); }
+        .dropdown:hover .dropdown-menu { display: block; }
+        .login-btn { background: var(--primary); color: var(--light); padding: 8px 20px; border-radius: 5px; text-decoration: none; font-weight: 600; transition: 0.3s; border: none; font-size: 16px; }
+        .login-btn:hover { background: rgba(255,255,255,0.9); color: var(--primary); }
+        .theme-toggle { background: transparent; color: var(--light); border: 1px solid var(--light); padding: 8px 12px; border-radius: 5px; cursor: button; transition: 0.3s; font-size: 16px; margin-right: 10px; }
+        .theme-toggle:hover { background: rgba(255,255,255,0.1); }
+        .nav-login-container { display: flex; align-items: center; margin-left: auto; }
+        .mobile-nav-toggle { display: none; background: none; border: none; color: var(--light); font-size: 1.5rem; cursor: pointer; }
+        .mobile-nav { position: fixed; top: 0; right: -100%; width: 280px; height: 100vh; background: var(--nav-footer-bg); padding: 80px 20px 20px; transition: right 0.3s ease; z-index: 99; box-shadow: -5px 0 15px rgba(0,0,0,0.1); }
+        .mobile-nav.active { right: 0; }
+        .mobile-nav ul { list-style: none; padding: 0; margin: 0; }
+        .mobile-nav ul li { margin-bottom: 15px; }
+        .mobile-nav ul li a { color: var(--light); text-decoration: none; font-size: 16px; display: block; padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.3); }
+        .mobile-nav-close { position: absolute; top: 20px; right: 20px; background: none; border: none; color: var(--light); font-size: 1.5rem; cursor: pointer; }
+        .overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); z-index: 98; display: none; }
+        .overlay.active { display: block; }
+        .mobile-dropdown { position: relative; }
+        .mobile-dropdown-toggle { display: flex; justify-content: space-between; align-items: center; width: 100%; }
+        .mobile-dropdown-menu { display: none; background: rgba(255,255,255,0.1); margin-top: 10px; border-radius: 5px; overflow: hidden; }
+        .mobile-dropdown-menu.active { display: block; }
+        .mobile-dropdown-menu li { margin-bottom: 0; }
+        .mobile-dropdown-menu li a { padding-left: 20px; border-bottom: 1px solid rgba(255,255,255,0.2); }
+        
+        .mobile-nav ul li:has(.login-btn),
+        .mobile-nav ul li:has(#mobileThemeToggle) {
+            display: flex;
+            justify-content: center;
+            width: 100%;
+            margin-bottom: 15px;
+        }
+        
+        .mobile-nav ul li .login-btn,
+        .mobile-nav ul li .theme-toggle {
+            width: 80%;
+            max-width: 200px;
+            justify-content: center;
+            text-align: center;
+            padding: 12px 20px;
+            font-size: 18px;
+        }
+        
+        .mobile-nav ul li:has(.login-btn) {
+            margin-top: 20px;
+            margin-bottom: 15px;
+        }
+        
+        .mobile-nav ul li:has(#mobileThemeToggle) {
+            margin-bottom: 15px;
+        }
+        
+        .mobile-nav ul li:not(:has(.login-btn)):not(:has(.theme-toggle)) {
+            text-align: left;
+        }
+        
+        .services-hero { min-height: 60vh; display: flex; align-items: center; background:  url('https://images.unsplash.com/photo-1512917774080-9991f1c4c750') center/cover no-repeat; position: relative; text-align: center;  color: white; opacity: 0.8;}
+        [data-theme="dark"] .services-hero { background:  url('https://images.unsplash.com/photo-1512917774080-9991f1c4c750') center/cover no-repeat; }
+        .services-hero-content { max-width: 800px; margin: 0 auto; padding: 0 20px; }
+        .services-hero-title { font-size: 3.5rem; font-weight: 800; margin-bottom: 1.5rem; text-shadow: 0 3px 15px rgba(0, 0, 0, 0.7); }
+        .services-hero-text { font-size: 1.4rem; font-weight: 400; color: rgba(255, 255, 255, 0.95); margin-bottom: 2.5rem; line-height: 1.6; }
+        
+        .section-padding { padding: 3.5rem 0; }
+        .section-title { font-size: 2.5rem; font-weight: 800; margin-bottom: 0.5rem; text-align: center; position: relative; color: var(--text-color); }
+        .section-subtitle { text-align: center; color: var(--text-muted); margin-bottom: 2.5rem; max-width: 700px; margin-left: auto; margin-right: auto; }
+        
+        .service-card-main { background: var(--card-bg); border-radius: 20px; padding: 2.5rem 2rem; box-shadow: var(--shadow); transition: all 0.4s ease; height: 100%; border: 2px solid transparent; position: relative; overflow: hidden; display: flex; flex-direction: column; }
+        .service-card-main:hover { transform: translateY(-10px); box-shadow: 0 15px 30px rgba(255,82,0,0.15); border-color: var(--primary); }
+        [data-theme="dark"] .service-card-main:hover { box-shadow: 0 15px 30px rgba(255,82,0,0.25); }
+        .service-icon-main { width: 80px; height: 80px; background: var(--primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem; color: white; font-size: 2rem; position: relative; flex-shrink: 0; }
+        .service-icon-main::after { content: ''; position: absolute; width: 100px; height: 100px; border: 2px solid var(--primary); border-radius: 50%; opacity: 0.2; }
+        .service-number { position: absolute; top: 20px; right: 20px; width: 40px; height: 40px; background: var(--primary); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 1rem; flex-shrink: 0; }
+        .service-features { margin-top: 1.5rem; flex-grow: 1; }
+        .service-feature-item { display: flex; align-items: center; margin-bottom: 0.6rem; }
+        .service-feature-item i { color: var(--primary); margin-right: 8px; font-size: 1rem; flex-shrink: 0; }
+        
+        .service-btn-container { margin-top: 1.5rem; text-align: center; flex-shrink: 0; }
+        .service-btn { background: var(--primary); color: white; padding: 0.7rem 1.8rem; border-radius: 8px; font-weight: 600; font-size: 0.95rem; transition: all 0.3s ease; text-decoration: none; display: inline-block; border: none; text-align: center; }
+        .service-btn:hover { background: rgb(220, 70, 0); color: white; transform: translateY(-2px); }
+        
+        .step-card { background: var(--card-bg); border-radius: 15px; padding: 2rem; box-shadow: var(--shadow); text-align: center; height: 100%; position: relative; display: flex; flex-direction: column; }
+        .step-number { width: 60px; height: 60px; background: var(--primary); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 1.5rem; margin: 0 auto 1.5rem; flex-shrink: 0; }
+        .step-card h4 { margin-bottom: 1rem; flex-shrink: 0; }
+        .step-card p { flex-grow: 1; }
+        
+        .process-timeline { position: relative; max-width: 1000px; margin: 3rem auto; }
+        .process-timeline::before { content: ''; position: absolute; top: 50px; left: 0; width: 100%; height: 3px; background: var(--primary); opacity: 0.3; }
+        .process-step { display: flex; flex-direction: column; align-items: center; text-align: center; position: relative; }
+        .process-icon { width: 90px; height: 90px; background: var(--card-bg); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2.2rem; color: var(--primary); margin-bottom: 1.5rem; box-shadow: var(--shadow); border: 3px solid var(--primary); flex-shrink: 0; }
+        .process-content { max-width: 250px; }
+        
+        .pricing-card { background: var(--card-bg); border-radius: 20px; padding: 2.5rem 2rem; box-shadow: var(--shadow); text-align: center; height: 100%; transition: all 0.3s ease; border: 2px solid transparent; display: flex; flex-direction: column; }
+        .pricing-card:hover { transform: translateY(-8px); box-shadow: 0 15px 30px rgba(255,82,0,0.15); border-color: var(--primary); }
+        [data-theme="dark"] .pricing-card:hover { box-shadow: 0 15px 30px rgba(255,82,0,0.25); }
+        .pricing-header { margin-bottom: 1.5rem; padding-bottom: 1.5rem; border-bottom: 1px solid rgba(0,0,0,0.1); flex-shrink: 0; }
+        [data-theme="dark"] .pricing-header { border-bottom: 1px solid rgba(255,255,255,0.1); }
+        .pricing-title { font-size: 1.6rem; font-weight: 700; margin-bottom: 0.5rem; }
+        .pricing-price { font-size: 2.5rem; font-weight: 800; color: var(--primary); margin-bottom: 0.5rem; }
+        .pricing-period { color: var(--text-muted); font-size: 1rem; }
+        .pricing-features { margin: 1.5rem 0; flex-grow: 1; }
+        .pricing-feature { display: flex; align-items: center; margin-bottom: 0.8rem; }
+        .pricing-feature i { color: var(--primary); margin-right: 10px; font-size: 1rem; flex-shrink: 0; }
+        .pricing-btn { background: var(--primary); color: white; padding: 0.9rem 2rem; border-radius: 8px; font-weight: 600; font-size: 1rem; transition: all 0.3s ease; text-decoration: none; display: inline-block; width: 100%; flex-shrink: 0; text-align: center; }
+        .pricing-btn:hover { background: rgb(220, 70, 0); color: white; }
+        .popular-plan { position: relative; overflow: hidden; }
+        .popular-badge { position: absolute; top: 20px; right: -35px; background: var(--primary); color: white; padding: 5px 40px; transform: rotate(45deg); font-weight: 600; font-size: 0.9rem; }
+        
+        .benefit-card { background: var(--card-bg); border-radius: 15px; padding: 2rem; box-shadow: var(--shadow); height: 100%; transition: all 0.3s ease; display: flex; flex-direction: column; }
+        .benefit-card:hover { transform: translateY(-8px); }
+        .benefit-icon { width: 65px; height: 65px; background: var(--primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.2rem; color: white; font-size: 1.6rem; flex-shrink: 0; }
+        .benefit-card h4 { flex-shrink: 0; margin-bottom: 0.8rem; }
+        .benefit-card p { flex-grow: 1; }
+        
+        .faq-section { background: var(--light-bg); }
+        .faq-card { background: var(--card-bg); border-radius: 15px; padding: 1.5rem; margin-bottom: 1rem; box-shadow: var(--shadow); border-left: 4px solid var(--primary); }
+        .faq-question { font-weight: 600; font-size: 1.1rem; margin-bottom: 1rem; color: var(--text-color); cursor: pointer; display: flex; justify-content: space-between; align-items: center; }
+        .faq-answer { color: var(--text-muted); line-height: 1.6; max-height: 0; overflow: hidden; transition: max-height 0.3s ease; }
+        .faq-card.active .faq-answer { max-height: 500px; margin-top: 1rem; }
+        .faq-toggle { color: var(--primary); font-size: 1.1rem; transition: transform 0.3s ease; }
+        .faq-card.active .faq-toggle { transform: rotate(180deg); }
+        
+        .cta-services { 
+            color: var(--text-color); 
+            padding: 3.5rem 0; 
+            position: relative;
+        }
+        [data-theme="dark"] .cta-services { 
+             
+            color: var(--text-color); 
+        }
+        .cta-services-title { 
+            font-size: 2.5rem; 
+            font-weight: 800; 
+            margin-bottom: 1rem; 
+        }
+        .cta-services-text { 
+            font-size: 1.1rem; 
+            color: var(--text-muted); 
+            margin-bottom: 2rem; 
+            max-width: 700px; 
+            margin-left: auto; 
+            margin-right: auto; 
+        }
+        .cta-btn-services { 
+            background: var(--primary); 
+            color: white; 
+            padding: 0.9rem 2.5rem; 
+            border-radius: 50px; 
+            font-weight: 700; 
+            font-size: 1rem; 
+            transition: all 0.3s ease; 
+            border: 2px solid var(--primary); 
+            text-decoration: none; 
+            display: inline-block; 
+        }
+        .cta-btn-services:hover { 
+            background: rgb(220, 70, 0); 
+            color: white; 
+            transform: translateY(-3px); 
+            border-color: rgb(220, 70, 0);
+            box-shadow: 0 10px 25px rgba(255, 82, 0, 0.3);
+        }
+        .cta-btn-alt { 
+            background: transparent; 
+            color: var(--primary); 
+            border: 2px solid var(--primary); 
+        }
+        .cta-btn-alt:hover { 
+            background: var(--primary); 
+            color: white; 
+        }
+        
+        [data-theme="dark"] .cta-btn-services { 
+            background: var(--primary); 
+            color: white; 
+        }
+        [data-theme="dark"] .cta-btn-services:hover { 
+            background: rgb(220, 70, 0); 
+            color: white; 
+            border-color: rgb(220, 70, 0); 
+        }
+        [data-theme="dark"] .cta-btn-alt { 
+            background: transparent; 
+            color: var(--primary); 
+            border-color: var(--primary); 
+        }
+        [data-theme="dark"] .cta-btn-alt:hover { 
+            background: var(--primary); 
+            color: white; 
+        }
+        
+        footer { background-color: var(--nav-footer-bg); color: var(--light); padding: 40px 0 20px; }
+        .footer-content { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 30px; margin-bottom: 30px; }
+        .footer-column h3 { margin-bottom: 15px; font-size: 17px; color: var(--light); font-weight: 600; }
+        .footer-column p { color: rgba(255,255,255,0.8); font-weight: 400; font-size: 16px; margin-bottom: 15px; }
+        .footer-column ul { list-style: none; padding: 0; }
+        .footer-column ul li { margin-bottom: 8px; }
+        .footer-column ul li a { color: rgba(255,255,255,0.8); text-decoration: none; transition: color 0.3s; font-weight: 400; font-size: 16px; display: inline-block; }
+        .footer-column ul li a:hover { color: var(--light); transform: translateX(5px); }
+        .contact-info p { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+        .contact-info i { color: var(--primary); width: 20px; }
+        .copyright { text-align: center; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.3); font-size: 16px; margin-top: 30px; color: rgba(255,255,255,0.8); font-weight: 400; }
+        .scroll-top { position: fixed; bottom: 2rem; right: 2rem; width: 50px; height: 50px; background: var(--primary); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; opacity: 0; visibility: hidden; transition: all 0.3s ease; z-index: 1000; box-shadow: 0 4px 15px rgba(255, 82, 0, 0.3); border: none; }
+        .scroll-top.show { opacity: 1; visibility: visible; }
+        .scroll-top:hover { transform: translateY(-5px) scale(1.1); background: rgb(220, 70, 0); }
+        [data-theme="dark"] .dropdown-menu { background: #111111; }
+        [data-theme="dark"] .dropdown-menu li a { color: #f5f5f5; }
+        [data-theme="dark"] .dropdown-menu li a:hover { background: rgba(255,255,255,0.1); color: var(--primary); }
+        [data-theme="dark"] .mobile-dropdown-menu { background: rgba(255,255,255,0.2); }
+        [data-theme="dark"] .mobile-dropdown-menu li a { color: #f5f5f5; }
+        
+        .how-it-works .process-step {
+            min-height: 320px;
+        }
+        
+        .service-card-main {
+            min-height: 500px;
+        }
+        
+        .pricing-card {
+            min-height: 500px;
+        }
+        
+        .benefit-card {
+            min-height: 250px;
+        }
+        
+        @media (max-width: 1200px) { 
+            .services-hero-title { font-size: 3rem; } 
+            .services-hero-text { font-size: 1.3rem; } 
+            .service-card-main { min-height: 480px; padding: 2rem 1.8rem; }
+            .service-icon-main { width: 75px; height: 75px; font-size: 1.8rem; margin-bottom: 1.3rem; }
+            .service-icon-main::after { width: 95px; height: 95px; }
+            .service-number { top: 15px; right: 15px; width: 38px; height: 38px; font-size: 0.95rem; }
+            .pricing-card { min-height: 480px; padding: 2rem 1.5rem; }
+            .pricing-price { font-size: 2.2rem; }
+            .benefit-card { min-height: 240px; padding: 1.8rem; }
+            .benefit-icon { width: 60px; height: 60px; font-size: 1.5rem; margin-bottom: 1rem; }
+            .how-it-works .process-step { min-height: 300px; }
+            .section-padding { padding: 3rem 0; }
+            .cta-services { padding: 3rem 0; }
+        }
+        
+        @media (max-width: 992px) { 
+            nav ul { display: none; } 
+            .mobile-nav-toggle { display: block; } 
+            .logo-text { font-size: 20px; } 
+            .logo-icon { width: 40px; height: 40px; } 
+            .services-hero-title { font-size: 2.5rem; } 
+            .process-timeline::before { display: none; } 
+            .process-step { margin-bottom: 2.5rem; } 
+            .service-card-main { min-height: 460px; padding: 1.8rem 1.5rem; margin-bottom: 1.5rem; }
+            .service-icon-main { width: 70px; height: 70px; font-size: 1.7rem; margin-bottom: 1.2rem; }
+            .service-icon-main::after { width: 90px; height: 90px; }
+            .service-number { top: 15px; right: 15px; width: 36px; height: 36px; font-size: 0.9rem; }
+            .pricing-card { min-height: 460px; padding: 1.8rem 1.2rem; margin-bottom: 1.5rem; }
+            .pricing-price { font-size: 2rem; }
+            .benefit-card { min-height: 220px; padding: 1.5rem; margin-bottom: 1rem; }
+            .benefit-icon { width: 55px; height: 55px; font-size: 1.4rem; margin-bottom: 0.9rem; }
+            .how-it-works .process-step { min-height: 280px; }
+            .section-padding { padding: 2.5rem 0; }
+            .cta-services { padding: 2.5rem 0; }
+        }
+        
+        @media (max-width: 768px) { 
+            .services-hero-title { font-size: 2rem; } 
+            .services-hero-text { font-size: 1.1rem; } 
+            .services-hero { min-height: 50vh; margin-top: 70px; } 
+            .service-card-main { min-height: 440px; padding: 1.5rem; }
+            .service-icon-main { width: 65px; height: 65px; font-size: 1.6rem; margin-bottom: 1rem; }
+            .service-icon-main::after { width: 85px; height: 85px; }
+            .service-number { top: 12px; right: 12px; width: 34px; height: 34px; font-size: 0.85rem; }
+            .service-btn { padding: 0.6rem 1.5rem; font-size: 0.9rem; }
+            .pricing-card { min-height: 440px; padding: 1.5rem; margin-bottom: 1.2rem; }
+            .pricing-price { font-size: 1.8rem; }
+            .pricing-title { font-size: 1.5rem; }
+            .pricing-btn { padding: 0.8rem 1.5rem; font-size: 0.95rem; }
+            .cta-services-title { font-size: 2rem; } 
+            .benefit-card { min-height: 200px; padding: 1.2rem; margin-bottom: 0.8rem; }
+            .benefit-icon { width: 50px; height: 50px; font-size: 1.3rem; margin-bottom: 0.8rem; }
+            .benefit-card h4 { font-size: 1.1rem; margin-bottom: 0.6rem; }
+            .benefit-card p { font-size: 0.9rem; }
+            .how-it-works .process-step { min-height: 260px; }
+            .process-icon { width: 80px; height: 80px; font-size: 2rem; margin-bottom: 1rem; }
+            .process-content h4 { font-size: 1.2rem; }
+            .process-content p { font-size: 0.9rem; }
+            .faq-card { padding: 1.2rem; }
+            .faq-question { font-size: 1rem; }
+            .section-padding { padding: 2rem 0; }
+            .cta-services { padding: 2rem 0; }
+        }
+        
+        @media (max-width: 576px) { 
+            .services-hero-title { font-size: 1.8rem; } 
+            .services-hero-text { font-size: 1rem; } 
+            .logo-text { font-size: 18px; } 
+            .logo-icon { width: 35px; height: 35px; } 
+            .service-card-main { min-height: 420px; padding: 1.2rem; }
+            .service-icon-main { width: 60px; height: 60px; font-size: 1.5rem; margin-bottom: 0.9rem; }
+            .service-icon-main::after { width: 80px; height: 80px; }
+            .service-number { top: 10px; right: 10px; width: 32px; height: 32px; font-size: 0.8rem; } 
+            .service-features { margin-top: 1rem; }
+            .service-feature-item { margin-bottom: 0.5rem; font-size: 0.9rem; }
+            .service-btn { padding: 0.6rem 1.2rem; font-size: 0.85rem; }
+            .pricing-card { min-height: 420px; padding: 1.2rem; margin-bottom: 1rem; }
+            .pricing-price { font-size: 1.7rem; } 
+            .pricing-title { font-size: 1.4rem; }
+            .pricing-feature { font-size: 0.9rem; margin-bottom: 0.6rem; }
+            .footer-content { grid-template-columns: 1fr; gap: 25px; text-align: center; } 
+            .contact-info p { justify-content: center; } 
+            .cta-services-title { font-size: 1.8rem; } 
+            .cta-services-text { font-size: 1rem; } 
+            .mobile-nav { width: 250px; }
+            .mobile-nav ul li .login-btn,
+            .mobile-nav ul li .theme-toggle {
+                width: 90%;
+            }
+            .benefit-card { min-height: 180px; padding: 1rem; margin-bottom: 0.8rem; }
+            .benefit-icon { width: 45px; height: 45px; font-size: 1.2rem; margin-bottom: 0.7rem; }
+            .benefit-card h4 { font-size: 1rem; margin-bottom: 0.5rem; }
+            .benefit-card p { font-size: 0.85rem; }
+            .how-it-works .process-step { min-height: 240px; }
+            .process-icon { width: 70px; height: 70px; font-size: 1.8rem; margin-bottom: 0.8rem; }
+            .process-content h4 { font-size: 1.1rem; }
+            .process-content p { font-size: 0.85rem; }
+            .section-padding { padding: 1.8rem 0; }
+            .section-subtitle { margin-bottom: 2rem; }
+            .cta-services { padding: 1.8rem 0; }
+        }
+        
+        @media (max-width: 480px) {
+            .services-hero-title { font-size: 1.6rem; }
+            .services-hero-text { font-size: 0.95rem; }
+            .section-subtitle { font-size: 0.9rem; margin-bottom: 1.5rem; }
+            .service-card-main { min-height: 400px; padding: 1rem; }
+            .service-icon-main { width: 55px; height: 55px; font-size: 1.4rem; margin-bottom: 0.8rem; }
+            .service-icon-main::after { width: 75px; height: 75px; }
+            .service-number { top: 8px; right: 8px; width: 30px; height: 30px; font-size: 0.75rem; }
+            .service-feature-item { font-size: 0.85rem; margin-bottom: 0.4rem; }
+            .service-btn { padding: 0.5rem 1rem; font-size: 0.8rem; }
+            .pricing-card { min-height: 400px; padding: 1rem; }
+            .pricing-price { font-size: 1.6rem; }
+            .pricing-title { font-size: 1.3rem; }
+            .pricing-feature { font-size: 0.85rem; margin-bottom: 0.5rem; }
+            .pricing-btn { padding: 0.7rem 1.2rem; font-size: 0.9rem; }
+            .benefit-card { min-height: 170px; padding: 0.9rem; }
+            .benefit-icon { width: 42px; height: 42px; font-size: 1.1rem; margin-bottom: 0.6rem; }
+            .benefit-card h4 { font-size: 0.95rem; margin-bottom: 0.4rem; }
+            .benefit-card p { font-size: 0.8rem; }
+            .how-it-works .process-step { min-height: 230px; }
+            .process-icon { width: 65px; height: 65px; font-size: 1.6rem; margin-bottom: 0.7rem; }
+            .process-content h4 { font-size: 1rem; }
+            .process-content p { font-size: 0.8rem; }
+            .cta-services-title { font-size: 1.6rem; }
+            .cta-services-text { font-size: 0.9rem; }
+            .cta-btn-services { padding: 0.7rem 1.5rem; font-size: 0.9rem; }
+            .faq-card { padding: 1rem; margin-bottom: 0.8rem; }
+            .section-padding { padding: 1.5rem 0; }
+            .cta-services { padding: 1.5rem 0; }
+        }
+        
+        @media (max-width: 400px) {
+            .services-hero-title { font-size: 1.5rem; }
+            .services-hero-text { font-size: 0.9rem; }
+            .section-subtitle { font-size: 0.85rem; }
+            .service-card-main { min-height: 380px; padding: 0.9rem; }
+            .service-icon-main { width: 50px; height: 50px; font-size: 1.3rem; margin-bottom: 0.7rem; }
+            .service-icon-main::after { width: 70px; height: 70px; }
+            .service-number { top: 8px; right: 8px; width: 28px; height: 28px; font-size: 0.7rem; }
+            .service-feature-item { font-size: 0.8rem; margin-bottom: 0.3rem; }
+            .service-btn { padding: 0.5rem 0.9rem; font-size: 0.75rem; }
+            .pricing-card { min-height: 380px; padding: 0.9rem; }
+            .pricing-price { font-size: 1.5rem; }
+            .pricing-title { font-size: 1.2rem; }
+            .pricing-feature { font-size: 0.8rem; margin-bottom: 0.4rem; }
+            .pricing-btn { padding: 0.6rem 1rem; font-size: 0.85rem; }
+            .benefit-card { min-height: 160px; padding: 0.8rem; }
+            .benefit-icon { width: 40px; height: 40px; font-size: 1rem; margin-bottom: 0.5rem; }
+            .benefit-card h4 { font-size: 0.9rem; margin-bottom: 0.3rem; }
+            .benefit-card p { font-size: 0.75rem; }
+            .how-it-works .process-step { min-height: 220px; }
+            .process-icon { width: 60px; height: 60px; font-size: 1.5rem; margin-bottom: 0.6rem; }
+            .process-content h4 { font-size: 0.95rem; }
+            .process-content p { font-size: 0.75rem; }
+            .cta-services-title { font-size: 1.5rem; }
+            .cta-services-text { font-size: 0.85rem; }
+            .cta-btn-services { padding: 0.6rem 1.2rem; font-size: 0.85rem; }
+            .section-padding { padding: 1.2rem 0; }
+            .cta-services { padding: 1.2rem 0; }
+        }
+    </style>
+</head>
+<body data-theme="light">
+    <header>
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center">
+                <div class="logo-container">
+                    <div class="logo-icon">
+                        <img src="Images/logo.jpeg" alt="Compass Housing Logo">
+                    </div>
+                    <div>
+                        <div class="logo-text">Compass Housing</div>
+                    </div>
+                </div>
+                
+                <nav class="d-none d-md-block">
+                    <ul>
+                        <li><a href="index.html">Home 1</a></li>
+                        <li><a href="index2.html">Home 2</a></li>
+                        <li><a href="aboutus.html">About Us</a></li>
+                        <li class="dropdown">
+                            <a href="service.html" class="active">Services <i class="fas fa-chevron-down"></i></a>
+                            <ul class="dropdown-menu">
+                                <li><a href="servicedetails.html">Service Details</a></li>
+                            </ul>
+                        </li>
+                        <li class="dropdown">
+                            <a href="blog.html">Blog <i class="fas fa-chevron-down"></i></a>
+                            <ul class="dropdown-menu">
+                                <li><a href="blogdetails.html">Blog Details</a></li>
+                            </ul>
+                        </li>
+                        <li class="dropdown">
+                            <a href="contact.html">Contact Us <i class="fas fa-chevron-down"></i></a>
+                            <ul class="dropdown-menu">
+                                <li><a href="additionalpages.html">Additional Page</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </nav>
+                
+                <div class="nav-login-container d-none d-md-block">
+                    <button class="theme-toggle" id="themeToggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <a href="login.html" class="login-btn">Login</a>
+                </div>
+                
+                <button class="mobile-nav-toggle d-md-none">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        
+        <div class="mobile-nav">
+            <button class="mobile-nav-close">
+                <i class="fas fa-times"></i>
+            </button>
+            <ul>
+                <li><a href="index.html">Home 1</a></li>
+                <li><a href="index2.html">Home 2</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+                <li class="mobile-dropdown">
+                    <a href="service.html" class="mobile-dropdown-toggle active">Services <i class="fas fa-chevron-down"></i></a>
+                    <ul class="mobile-dropdown-menu">
+                        <li><a href="servicedetails.html">Service Details</a></li>
+                    </ul>
+                </li>
+                <li class="mobile-dropdown">
+                    <a href="blog.html" class="mobile-dropdown-toggle">Blog <i class="fas fa-chevron-down"></i></a>
+                    <ul class="mobile-dropdown-menu">
+                        <li><a href="blogdetails.html">Blog Details</a></li>
+                    </ul>
+                </li>
+                <li class="mobile-dropdown">
+                    <a href="contact.html" class="mobile-dropdown-toggle">Contact Us <i class="fas fa-chevron-down"></i></a>
+                    <ul class="mobile-dropdown-menu">
+                        <li><a href="additionalpages.html">Additional Page</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <button class="theme-toggle" id="mobileThemeToggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </li>
+                <li>
+                    <a href="login.html" class="login-btn">Login</a>
+                </li>
+            </ul>
+        </div>
+        <div class="overlay"></div>
+    </header>
+
+    <section class="services-hero">
+        <div class="container">
+            <div class="services-hero-content">
+                <h1 class="services-hero-title">Comprehensive Real Estate Services</h1>
+                <p class="services-hero-text">Discover our full range of premium real estate solutions designed to help you find, buy, sell, and manage properties with confidence and ease.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <div class="container">
+            <h2 class="section-title">Our Core Services</h2>
+            <p class="section-subtitle">Expert solutions tailored to meet all your real estate needs, from finding your dream home to managing your investment portfolio.</p>
+            
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card-main">
+                        <div class="service-number">01</div>
+                        <div class="service-icon-main">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <h3>Property Search & Acquisition</h3>
+                        <p class="text-muted">Find your perfect property with our comprehensive search tools and expert guidance. We help you navigate the entire buying process.</p>
+                        
+                        <div class="service-features">
+                            <div class="service-feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Personalized property matching</span>
+                            </div>
+                            <div class="service-feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Virtual and physical tours</span>
+                            </div>
+                            <div class="service-feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Neighborhood analysis</span>
+                            </div>
+                            <div class="service-feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Market trend insights</span>
+                            </div>
+                        </div>
+                        <div class="service-btn-container">
+                            <a href="servicedetails.html" class="service-btn">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card-main">
+                        <div class="service-number">02</div>
+                        <div class="service-icon-main">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3>Investment Consulting</h3>
+                        <p class="text-muted">Maximize your returns with our expert investment advice and market analysis. Build a profitable real estate portfolio.</p>
+                        
+                        <div class="service-features">
+                            <div class="service-feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>ROI analysis and projections</span>
+                            </div>
+                            <div class="service-feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Market research & trends</span>
+                            </div>
+                            <div class="service-feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Risk assessment & mitigation</span>
+                            </div>
+                            <div class="service-feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Portfolio diversification strategies</span>
+                            </div>
+                        </div>
+                        <div class="service-btn-container">
+                            <a href="servicedetails.html" class="service-btn">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card-main">
+                        <div class="service-number">03</div>
+                        <div class="service-icon-main">
+                            <i class="fas fa-balance-scale"></i>
+                        </div>
+                        <h3>Home Valuation & Sales</h3>
+                        <p class="text-muted">Get accurate property valuations and expert sales support to maximize your property's market value and ensure a smooth selling process.</p>
+                        
+                        <div class="service-features">
+                            <div class="service-feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Comprehensive market analysis</span>
+                            </div>
+                            <div class="service-feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Professional photography & staging</span>
+                            </div>
+                            <div class="service-feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Strategic marketing campaigns</span>
+                            </div>
+                            <div class="service-feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Negotiation & closing support</span>
+                            </div>
+                        </div>
+                        <div class="service-btn-container">
+                            <a href="servicedetails.html" class="service-btn">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card-main">
+                        <div class="service-number">04</div>
+                        <div class="service-icon-main">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <h3>Property Management</h3>
+                        <p class="text-muted">Professional property management services for rental properties, ensuring maximum occupancy and optimal returns on your investment.</p>
+                        
+                        <div class="service-features">
+                            <div class="service-feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Tenant screening & placement</span>
+                            </div>
+                            <div class="service-feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Rent collection & financial reporting</span>
+                            </div>
+                            <div class="service-feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Maintenance coordination</span>
+                            </div>
+                            <div class="service-feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Legal compliance management</span>
+                            </div>
+                        </div>
+                        <div class="service-btn-container">
+                            <a href="servicedetails.html" class="service-btn">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card-main">
+                        <div class="service-number">05</div>
+                        <div class="service-icon-main">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h3>Legal & Financial Assistance</h3>
+                        <p class="text-muted">Navigate the complex legal and financial aspects of real estate transactions with our expert guidance and support services.</p>
+                        
+                        <div class="service-features">
+                            <div class="service-feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Contract review & preparation</span>
+                            </div>
+                            <div class="service-feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Mortgage & financing guidance</span>
+                            </div>
+                            <div class="service-feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Title search & insurance</span>
+                            </div>
+                            <div class="service-feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Tax planning & consultation</span>
+                            </div>
+                        </div>
+                        <div class="service-btn-container">
+                            <a href="servicedetails.html" class="service-btn">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card-main">
+                        <div class="service-number">06</div>
+                        <div class="service-icon-main">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <h3>Commercial Real Estate</h3>
+                        <p class="text-muted">Specialized services for commercial properties including office spaces, retail locations, and industrial facilities.</p>
+                        
+                        <div class="service-features">
+                            <div class="service-feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Commercial property search</span>
+                            </div>
+                            <div class="service-feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Lease negotiation & management</span>
+                            </div>
+                            <div class="service-feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Investment property analysis</span>
+                            </div>
+                            <div class="service-feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Property development consulting</span>
+                            </div>
+                        </div>
+                        <div class="service-btn-container">
+                            <a href="servicedetails.html" class="service-btn">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding how-it-works">
+        <div class="container">
+            <h2 class="section-title">How Our Services Work</h2>
+            <p class="section-subtitle">A seamless process designed to provide you with the best real estate experience from start to finish.</p>
+            
+            <div class="process-timeline">
+                <div class="row">
+                    <div class="col-lg-3 col-md-6">
+                        <div class="process-step">
+                            <div class="process-icon">
+                                <i class="fas fa-search"></i>
+                            </div>
+                            <div class="process-content">
+                                <h4>Discovery & Consultation</h4>
+                                <p class="text-muted">We start by understanding your needs, preferences, and goals through detailed consultations.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-3 col-md-6">
+                        <div class="process-step">
+                            <div class="process-icon">
+                                <i class="fas fa-clipboard-list"></i>
+                            </div>
+                            <div class="process-content">
+                                <h4>Planning & Strategy</h4>
+                                <p class="text-muted">We develop a customized strategy based on your objectives and market conditions.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-3 col-md-6">
+                        <div class="process-step">
+                            <div class="process-icon">
+                                <i class="fas fa-handshake"></i>
+                            </div>
+                            <div class="process-content">
+                                <h4>Execution & Support</h4>
+                                <p class="text-muted">Our team executes the plan while providing continuous support and guidance.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-3 col-md-6">
+                        <div class="process-step">
+                            <div class="process-icon">
+                                <i class="fas fa-home"></i>
+                            </div>
+                            <div class="process-content">
+                                <h4>Follow-up & Maintenance</h4>
+                                <p class="text-muted">We ensure ongoing support and maintenance for long-term satisfaction.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding pricing-section">
+        <div class="container">
+            <h2 class="section-title">Service Packages</h2>
+            <p class="section-subtitle">Choose the package that best fits your real estate needs and budget.</p>
+            
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <h3 class="pricing-title">Basic Package</h3>
+                            <div class="pricing-price">$999</div>
+                            <div class="pricing-period">One-time fee</div>
+                        </div>
+                        
+                        <div class="pricing-features">
+                            <div class="pricing-feature">
+                                <i class="fas fa-check"></i>
+                                <span>Property Search Assistance</span>
+                            </div>
+                            <div class="pricing-feature">
+                                <i class="fas fa-check"></i>
+                                <span>Basic Market Analysis</span>
+                            </div>
+                            <div class="pricing-feature">
+                                <i class="fas fa-check"></i>
+                                <span>Email Support</span>
+                            </div>
+                            <div class="pricing-feature">
+                                <i class="fas fa-times"></i>
+                                <span class="text-muted">Legal Assistance</span>
+                            </div>
+                            <div class="pricing-feature">
+                                <i class="fas fa-times"></i>
+                                <span class="text-muted">Property Management</span>
+                            </div>
+                        </div>
+                        
+                        <a href="contact.html" class="pricing-btn">Get Started</a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="pricing-card popular-plan">
+                        <div class="popular-badge">Most Popular</div>
+                        <div class="pricing-header">
+                            <h3 class="pricing-title">Professional Package</h3>
+                            <div class="pricing-price">$2,499</div>
+                            <div class="pricing-period">One-time fee</div>
+                        </div>
+                        
+                        <div class="pricing-features">
+                            <div class="pricing-feature">
+                                <i class="fas fa-check"></i>
+                                <span>Full Property Search</span>
+                            </div>
+                            <div class="pricing-feature">
+                                <i class="fas fa-check"></i>
+                                <span>Comprehensive Market Analysis</span>
+                            </div>
+                            <div class="pricing-feature">
+                                <i class="fas fa-check"></i>
+                                <span>Phone & Email Support</span>
+                            </div>
+                            <div class="pricing-feature">
+                                <i class="fas fa-check"></i>
+                                <span>Legal Assistance</span>
+                            </div>
+                            <div class="pricing-feature">
+                                <i class="fas fa-times"></i>
+                                <span class="text-muted">Property Management</span>
+                            </div>
+                        </div>
+                        
+                        <a href="contact.html" class="pricing-btn">Get Started</a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <h3 class="pricing-title">Premium Package</h3>
+                            <div class="pricing-price">$4,999</div>
+                            <div class="pricing-period">One-time fee</div>
+                        </div>
+                        
+                        <div class="pricing-features">
+                            <div class="pricing-feature">
+                                <i class="fas fa-check"></i>
+                                <span>Complete Property Solution</span>
+                            </div>
+                            <div class="pricing-feature">
+                                <i class="fas fa-check"></i>
+                                <span>Investment Consulting</span>
+                            </div>
+                            <div class="pricing-feature">
+                                <i class="fas fa-check"></i>
+                                <span>Priority 24/7 Support</span>
+                            </div>
+                            <div class="pricing-feature">
+                                <i class="fas fa-check"></i>
+                                <span>Full Legal Assistance</span>
+                            </div>
+                            <div class="pricing-feature">
+                                <i class="fas fa-check"></i>
+                                <span>Property Management</span>
+                            </div>
+                        </div>
+                        
+                        <a href="contact.html" class="pricing-btn">Get Started</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding why-choose-services">
+        <div class="container">
+            <h2 class="section-title">Why Choose Our Services</h2>
+            <p class="section-subtitle">Experience the difference with our client-focused approach and expert solutions.</p>
+            
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <h4>Expert Team</h4>
+                        <p class="text-muted">Our team consists of certified real estate professionals with years of industry experience.</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-chart-pie"></i>
+                        </div>
+                        <h4>Data-Driven Approach</h4>
+                        <p class="text-muted">We use advanced analytics and market data to make informed decisions and recommendations.</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h4>Personalized Service</h4>
+                        <p class="text-muted">Every client receives customized solutions tailored to their unique needs and goals.</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h4>Full Transparency</h4>
+                        <p class="text-muted">We maintain complete transparency throughout the process with no hidden fees or surprises.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-services">
+        <div class="container text-center">
+            <h2 class="cta-services-title">Ready to Transform Your Real Estate Experience?</h2>
+            <p class="cta-services-text">Join thousands of satisfied clients who have found their perfect properties and maximized their investments with our expert services.</p>
+            <div class="d-flex flex-wrap justify-content-center gap-3 mt-4">
+                <a href="contact.html" class="cta-btn-services">
+                    <i class="fas fa-calendar-alt me-2"></i> Schedule Free Consultation
+                </a>
+                
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Compass Housing Society</h3>
+                    <p>Your trusted partner in finding the perfect property. Find your happy place with us through our expert guidance and premium property selections.</p>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home1</a></li>
+                        <li><a href="index2.html">Home2</a></li>
+                        <li><a href="aboutus.html">About Us</a></li>
+                        <li><a href="service.html">Services</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Our Services</h3>
+                    <ul>
+                        <li><a href="service.html">Property Search</a></li>
+                        <li><a href="service.html">Investment Consulting</a></li>
+                        <li><a href="service.html">Home Valuation</a></li>
+                        <li><a href="service.html">Property Management</a></li>
+                        <li><a href="service.html">Legal Assistance</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Contact Information</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Estate Avenue, City Center, 10001</p>
+                        <p><i class="fas fa-phone"></i> +1 (234) 567-8900</p>
+                        <p><i class="fas fa-envelope"></i> info@compasshousing.com</p>
+                        <p><i class="fas fa-clock"></i> Mon-Fri: 9AM-6PM, Sat: 10AM-4PM</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="copyright">
+                © 2023 Compass Housing Society. All rights reserved. | Find Your Happy Place
+            </div>
+        </div>
+    </footer>
+
+    <div class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        const mobileNavToggle = document.querySelector('.mobile-nav-toggle');
+        const mobileNav = document.querySelector('.mobile-nav');
+        const mobileNavClose = document.querySelector('.mobile-nav-close');
+        const overlay = document.querySelector('.overlay');
+        
+        mobileNavToggle.addEventListener('click', () => {
+            mobileNav.classList.add('active');
+            overlay.classList.add('active');
+        });
+        
+        mobileNavClose.addEventListener('click', () => {
+            mobileNav.classList.remove('active');
+            overlay.classList.remove('active');
+        });
+        
+        overlay.addEventListener('click', () => {
+            mobileNav.classList.remove('active');
+            overlay.classList.remove('active');
+        });
+        
+        const mobileDropdownToggles = document.querySelectorAll('.mobile-dropdown-toggle');
+        
+        mobileDropdownToggles.forEach(toggle => {
+            toggle.addEventListener('click', (e) => {
+                e.preventDefault();
+                const dropdownMenu = toggle.nextElementSibling;
+                dropdownMenu.classList.toggle('active');
+                
+                const chevron = toggle.querySelector('i');
+                chevron.classList.toggle('fa-chevron-down');
+                chevron.classList.toggle('fa-chevron-up');
+            });
+        });
+        
+        const themeToggle = document.getElementById('themeToggle');
+        const mobileThemeToggle = document.getElementById('mobileThemeToggle');
+        const themeIcon = themeToggle ? themeToggle.querySelector('i') : null;
+        const mobileThemeIcon = mobileThemeToggle ? mobileThemeToggle.querySelector('i') : null;
+        
+        function toggleTheme() {
+            const currentTheme = document.body.getAttribute('data-theme');
+            const newTheme = currentTheme === 'light' ? 'dark' : 'light';
+            
+            document.body.setAttribute('data-theme', newTheme);
+            if (themeIcon) {
+                themeIcon.className = newTheme === 'light' ? 'fas fa-moon' : 'fas fa-sun';
+            }
+            if (mobileThemeIcon) {
+                mobileThemeIcon.className = newTheme === 'light' ? 'fas fa-moon' : 'fas fa-sun';
+            }
+            
+            localStorage.setItem('theme', newTheme);
+        }
+        
+        if (themeToggle) {
+            themeToggle.addEventListener('click', toggleTheme);
+        }
+        
+        if (mobileThemeToggle) {
+            mobileThemeToggle.addEventListener('click', toggleTheme);
+        }
+        
+        const savedTheme = localStorage.getItem('theme');
+        if (savedTheme) {
+            document.body.setAttribute('data-theme', savedTheme);
+            if (themeIcon) {
+                themeIcon.className = savedTheme === 'light' ? 'fas fa-moon' : 'fas fa-sun';
+            }
+            if (mobileThemeIcon) {
+                mobileThemeIcon.className = savedTheme === 'light' ? 'fas fa-moon' : 'fas fa-sun';
+            }
+        }
+        
+        const scrollTop = document.getElementById('scrollTop');
+        window.addEventListener('scroll', () => {
+            scrollTop.classList.toggle('show', window.scrollY > 300);
+        });
+        
+        scrollTop.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+        
+        const faqQuestions = document.querySelectorAll('.faq-question');
+        
+        faqQuestions.forEach(question => {
+            question.addEventListener('click', () => {
+                const faqCard = question.parentElement;
+                const isActive = faqCard.classList.contains('active');
+                
+                document.querySelectorAll('.faq-card').forEach(card => {
+                    card.classList.remove('active');
+                });
+                
+                if (!isActive) {
+                    faqCard.classList.add('active');
+                }
+            });
+        });
+        
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href === '#') return;
+                
+                e.preventDefault();
+                const target = document.querySelector(href);
+                if (target) {
+                    window.scrollTo({
+                        top: target.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    if (mobileNav.classList.contains('active')) {
+                        mobileNav.classList.remove('active');
+                        overlay.classList.remove('active');
+                    }
+                }
+            });
+        });
+        
+        document.addEventListener('DOMContentLoaded', function() {
+            const currentPage = window.location.pathname.split('/').pop();
+            const navLinks = document.querySelectorAll('.nav-link, .mobile-nav a');
+            
+            navLinks.forEach(link => {
+                const linkHref = link.getAttribute('href');
+                if (linkHref === currentPage || 
+                    (currentPage === '' && linkHref === 'service.html')) {
+                    link.classList.add('active');
+                }
+            });
+        });
+        
+        document.querySelectorAll('.service-card-main, .pricing-card, .benefit-card').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                if (this.classList.contains('service-card-main')) {
+                    this.style.transform = 'translateY(-10px)';
+                } else if (this.classList.contains('pricing-card')) {
+                    this.style.transform = 'translateY(-8px)';
+                } else {
+                    this.style.transform = 'translateY(-8px)';
+                }
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0)';
+            });
+        });
+    </script>
+</body>
+</html>
